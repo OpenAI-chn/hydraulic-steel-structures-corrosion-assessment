@@ -40,7 +40,7 @@ This repository contains selected materials from the study. Other project data a
 
 ## Citation
 
-If you use these materials, please cite the associated manuscript:
+If you use these materials, please cite the associated paper:
 
 **“A closed-loop edge-server collaborative intelligence framework for corrosion assessment and 3D visualization of hydraulic steel structures.”**  
-`[ AUTHORS, JOURNAL, YEAR, AND DOI WHEN AVAILABLE]`
+
